@@ -56,5 +56,3 @@ python3 main.py 8.8.8.8 -o output.json
 ## 📜 License
 
 This project is licensed under the [MIT License](https://www.google.com/search?q=LICENSE).
-
-```
