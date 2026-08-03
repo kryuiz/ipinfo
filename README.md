@@ -22,7 +22,7 @@ Powered by [ip-api.com](https://ip-api.com/).
 Get summary info for a target domain or IP:
 ```bash
 python3 main.py google.com
-
+```
 ```
 
 ### Query Your Own Public IP
@@ -57,7 +57,5 @@ python3 main.py 8.8.8.8 -o output.json
 ## 📜 License
 
 This project is licensed under the [MIT License](https://www.google.com/search?q=LICENSE).
-
-```
 
 ```
