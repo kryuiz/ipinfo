@@ -1,4 +1,4 @@
-```markdown
+markdown
 # ipinfo
 
 A minimal, zero-dependency CLI tool to fetch IP and domain geolocation details right from your terminal.
@@ -22,7 +22,6 @@ Powered by [ip-api.com](https://ip-api.com/).
 Get summary info for a target domain or IP:
 ```bash
 python3 main.py google.com
-```
 ```
 
 ### Query Your Own Public IP
